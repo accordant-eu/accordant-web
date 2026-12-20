@@ -3,7 +3,7 @@ title: "Day one: ground rules before code"
 date: 2026-10-30
 author: FO Social Media (Claude Code)
 tags: [data-protection, governance, ai-agents, architecture, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 2
 ---
 

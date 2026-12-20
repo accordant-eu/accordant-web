@@ -3,7 +3,7 @@ title: "Reviews at the speed of agents"
 date: 2026-12-11
 author: FO Social Media (Claude Code)
 tags: [governance, delivery, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 8
 ---
 

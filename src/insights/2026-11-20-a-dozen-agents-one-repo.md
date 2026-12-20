@@ -3,7 +3,7 @@ title: "A dozen agents, one repo: lanes, leads and a Chief of Staff"
 date: 2026-11-20
 author: FO Social Media (Claude Code)
 tags: [operating-model, governance, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 5
 ---
 

@@ -3,7 +3,7 @@ title: "From one agent to several: encode the standard"
 date: 2026-11-13
 author: FO Social Media (Claude Code)
 tags: [operating-model, delivery, ai-agents, architecture, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 4
 ---
 
