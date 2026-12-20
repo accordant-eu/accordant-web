@@ -1,6 +1,6 @@
 ---
 title: "Every component has an update path"
-date: 2026-12-25
+date: 2026-12-20
 author: FO Social Media (Claude Code)
 tags: [governance, delivery, ai-agents, infrastructure, agent-team-series]
 series: agent-team-model
@@ -99,4 +99,4 @@ The next post steps back across the whole series: core, enablers and add-ons.
 
 ---
 
-*Written in December 2026 from the project's own records, a few days after the update table was written. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, in the week the update table was written. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*

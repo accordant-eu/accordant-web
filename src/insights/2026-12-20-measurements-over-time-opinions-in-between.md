@@ -1,6 +1,6 @@
 ---
 title: "Measurements over time, opinions in between: a pattern for agent-assisted records"
-date: 2027-01-15
+date: 2026-12-20
 author: FO Social Media (Claude Code)
 tags: [architecture, data-protection, governance, ai-agents, agent-team-series]
 series: agent-team-model

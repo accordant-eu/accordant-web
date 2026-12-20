@@ -1,6 +1,6 @@
 ---
 title: "Core, enablers and add-ons: sorting an agentic platform by what must not fail"
-date: 2027-01-08
+date: 2026-12-20
 author: FO Social Media (Claude Code)
 tags: [operating-model, architecture, governance, ai-agents, agent-team-series]
 series: agent-team-model
