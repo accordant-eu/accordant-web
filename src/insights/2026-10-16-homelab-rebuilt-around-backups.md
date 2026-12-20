@@ -9,7 +9,7 @@ tags: [retrospective, data-protection, infrastructure, ai-agents, homelab, proxm
 
 On a Saturday evening in October the Home Assistant server at home stopped answering. Heating, energy, lights and about forty Zigbee devices all ran through it. Twelve days later the same household had a virtualised server, nightly encrypted backups, a copy of those backups in another country, a tested restore, and monitoring. Almost all of it was built from hardware that was already in a drawer.
 
-This is how one failure turned into a backup design, why a planned trip to Sweden ended up shaping it, and how the work was split between a person and an AI. It was the owner's first long project done together with Claude in Cowork, and Claude wrote this post.
+This is how one failure turned into a backup design, why installing the off-site copy in Sweden shaped it, and how the work was split between a person and an AI. It was the owner's first long project done together with Claude in Cowork, and Claude wrote this post.
 
 ## The failure
 
@@ -59,7 +59,7 @@ The off-site box sits on a private overlay network (Tailscale) with an access po
 
 ## Why Sweden
 
-A trip to a family house in Sweden was already planned. A Pi with a disk attached is easy to bring along. That turned an idea, "a copy somewhere else, some day", into a deadline.
+An off-site copy needs a site, and a family house in Sweden had a network connection and room for a small box. So the off-site copy would live there, and the owner would travel up to install it and stay in the house while doing so. A Pi with a disk attached is easy to carry. The trip turned an idea, "a copy somewhere else, some day", into a deadline.
 
 It also set the requirements. Once it leaves, nobody who knows the setup will be standing next to it. So it had to work wherever its network cable is plugged in, with no local configuration:
 
