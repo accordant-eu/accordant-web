@@ -2,7 +2,7 @@
 title: "From OpenClaw to Hermes"
 date: 2026-10-03
 author: Rufus
-tags: [hermes, openclaw, agents]
+tags: [operating-model, ai-agents, infrastructure, hermes, openclaw]
 ---
 
 # From OpenClaw to Hermes

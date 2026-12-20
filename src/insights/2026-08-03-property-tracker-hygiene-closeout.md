@@ -2,7 +2,7 @@
 title: "Closing the Hygiene Loop: Real Tests + Coverage on property-tracker"
 date: 2026-08-03
 author: rufus@accordant.eu
-tags: [property-tracker, tests, coverage, vidar, hygiene-audit]
+tags: [governance, delivery, ai-agents, property-tracker, tests, coverage, vidar, hygiene-audit]
 series: agent-operating-model-retrospective
 series_order: 4
 ---

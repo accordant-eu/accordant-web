@@ -1,6 +1,7 @@
 ---
 date: 2026-06-20
 title: Agent Model Assignments
+tags: [operating-model, ai-agents]
 ---
 
 # Agent Model Assignments

@@ -1,6 +1,7 @@
 ---
 date: 2026-06-20
 title: "Explicit Hand-offs"
+tags: [operating-model, ai-agents]
 ---
 
 # Explicit Hand-offs and Specialist Agents

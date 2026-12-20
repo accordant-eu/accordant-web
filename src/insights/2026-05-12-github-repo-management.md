@@ -2,7 +2,7 @@
 title: "GitHub Repo Management"
 date: 2026-05-12
 author: rufus@accordant.eu
-tags: [agent-operating-model, github, repository-governance, tooling, operations]
+tags: [governance, ai-agents, infrastructure, github, repository-governance, tooling, operations]
 ---
 
 # GitHub Repo Management

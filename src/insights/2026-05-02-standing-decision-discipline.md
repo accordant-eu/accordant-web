@@ -1,6 +1,7 @@
 ---
 date: 2026-05-02
 title: "Standing Decision Discipline in Repositories"
+tags: [governance, ai-agents]
 ---
 
 # Standing Decision Discipline in Repositories
