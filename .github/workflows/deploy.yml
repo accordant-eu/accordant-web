@@ -1,22 +1,26 @@
 name: Build & Deploy
 
+# Builds on a GitHub-hosted runner and copies _site to the VPS over SSH.
+# Replaces the self-hosted runner on the VPS (security review 2026-12-20): a public repo
+# should not be able to run jobs on the production server.
+
 on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: accordant-web-production
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
-    # Self-hosted runner on the target VPS (srv1055555).
-    # This avoids external SSH timeouts and GitHub runner IP whitelisting issues.
-    # Runner must be registered with label 'self-hosted' (default) and have Node 24 + git available.
-    runs-on: self-hosted
-
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-          clean: true
 
       - name: Setup Node
         uses: actions/setup-node@v7
@@ -33,21 +37,34 @@ jobs:
       - name: Verify build output
         run: |
           set -e
-          if ! head -1 "$GITHUB_WORKSPACE/_site/index.html" | grep -q "<!DOCTYPE html>"; then
+          if ! head -1 _site/index.html | grep -q "<!DOCTYPE html>"; then
             echo "ERROR: Built index.html is missing <!DOCTYPE html>"
-            head -5 "$GITHUB_WORKSPACE/_site/index.html"
+            head -5 _site/index.html
             exit 1
           fi
-          if ! grep -q "Two AI systems, one codebase" "$GITHUB_WORKSPACE/_site/index.html"; then
+          if ! grep -q "Two AI systems, one codebase" _site/index.html; then
             echo "ERROR: Case study section missing from built index.html"
             exit 1
           fi
           echo "Build verification passed"
 
       - name: Deploy to server
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          # The VPS's public host key, pinned so the deploy refuses an impostor host.
+          HOST_KEY: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGKkQP4JaM916eOk2bzG04tWyw08Me1iyuMMEVjS0PHm
         run: |
-          set -e
+          set -euo pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s %s\n' "$DEPLOY_HOST" "$HOST_KEY" > ~/.ssh/known_hosts
+          SSH="ssh -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           TARGET=/srv/accordant-web
-          rm -rf "$TARGET/_site"
-          cp -r "$GITHUB_WORKSPACE/_site" "$TARGET/"
+          # Upload next to the live copy, then swap, so the site is never half-deployed.
+          rsync -a --delete --chmod=D755,F644 -e "$SSH" _site/ "$DEPLOY_USER@$DEPLOY_HOST:$TARGET/_site.new/"
+          $SSH "$DEPLOY_USER@$DEPLOY_HOST" "set -e; cd $TARGET; rm -rf _site.old; mv _site _site.old; mv _site.new _site; rm -rf _site.old"
           echo "Deployed: $(git rev-parse --short HEAD)"
+          rm -f ~/.ssh/deploy_key
