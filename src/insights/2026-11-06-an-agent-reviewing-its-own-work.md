@@ -62,7 +62,7 @@ Four remediation pull requests followed the same day, including the first restor
 
 **Fixes need testing too.** On 3 November two faults turned up that came from the remediation itself. A comment added to silence a linter had swallowed part of a line of code, so a request went out empty. The tests used a fake in that spot and never noticed. A new security header blocked a redirect to an outside login page. Two more lines went into the checklist: a change made to satisfy a tool gets the same test as a change in behaviour, and a security header is tried against every flow that leaves the site.
 
-**A review that stopped a step.** On 6 November a self-review ran before the first code for a new area that would hold more sensitive records, because that step opened new surface. It found that everything that walked the document archive walked every document. Once the new records landed in the same store, another domain's code would read them with the wrong masking. Nothing did that yet. The review made the fix a precondition: the new area's first pull request had to keep each domain's documents apart and prove it with a test.
+**A review that stopped a step.** On 6 November a self-review ran before the first code for the new health domain, because that step opened new surface. It found that everything that walked the document archive walked every document. Once health records landed in the same store, the finance code would read them with the wrong masking. Nothing did that yet. The review made the fix a precondition: the first health pull request had to keep each domain's documents apart and prove it with a test.
 
 ## The checklist learns
 

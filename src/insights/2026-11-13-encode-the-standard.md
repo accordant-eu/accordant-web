@@ -21,7 +21,7 @@ A holistic review on 12 November read the whole codebase and the way it was bein
 
 The first was about the pages. The app had a good kit of shared parts: a header, figure tiles, tabs, a list of what needs attention. But only three pages used them together. The other 51 templates did not use the shared header. Fifteen carried their own style block, and there were 304 inline styles in all. The review put it in one line: the page anatomy was "a kit, not a contract". Each agent built a page its own way, which is why the app felt like several apps.
 
-The second was about the code's layers. The rule was that the platform never imports a domain; domains plug into the platform. In practice, outside the one domain already built as a separate package, 36 modules formed one tangle in which everything could reach everything. Hundreds of imports were tucked inside functions just to keep the cycle loadable.
+The second was about the code's layers. The rule was that the platform never imports a domain; domains plug into the platform. In practice, outside the health domain, already built as a separate package, 36 modules formed one tangle in which everything could reach everything. Hundreds of imports were tucked inside functions just to keep the cycle loadable.
 
 Neither was anyone's fault. Each agent had read the rules and followed them as it understood them. With one agent, drift like this is slow and one review catches it. With four agents writing in parallel, the drift multiplies, and a rule written only in prose is read four ways.
 

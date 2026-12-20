@@ -29,7 +29,7 @@ That sentence sounds modest. It changed how the team worked. An agent saying "do
 
 ## Gap one: test data that fits the code
 
-On the night of 18 November two fixes in one of the app's domains changed what counted. Both had passed their tests. Both were merged, then reverted later that night, before any release reached the live server.
+On the night of 18 November two fixes in the health domain changed what counted. Both had passed their tests. Both were merged, then reverted later that night, before any release reached the live server.
 
 The tests had passed on fixture texts written to fit the parser. Real documents have shapes nobody had thought to write down. Fictitious data, however careful, cannot show how a rule meets the documents it will actually read.
 

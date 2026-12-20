@@ -44,7 +44,7 @@ The table did not stay flat. Some areas grew big enough to need their own agent 
 
 The lead and the new workstream agree their boundary. The Chief of Staff approves it and adds the row, and asks the owner when unsure. The subordinate reports to its lead.
 
-In the weeks that followed, that is how the finance agent got a subordinate workstream for one part of its area, how the Chief of Staff got a Design workstream and a Platform workstream, and how Operations got DevOps, which builds the deploy code and CI but has no access to the server.
+In the weeks that followed, that is how the finance agent got a Property Manager workstream for the rental properties, how the Chief of Staff got a Design workstream and a Platform workstream, and how Operations got DevOps, which builds the deploy code and CI but has no access to the server.
 
 It also works in reverse. When a subordinate has nothing to do, it is **folded** back into its lead: the row and its brief stay, but it has no session of its own until there is work. Two workstreams were folded this way within weeks of being created. That is not a failure. An agent with an empty queue still costs attention.
 
