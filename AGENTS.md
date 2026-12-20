@@ -67,7 +67,8 @@ is off. CI runs the same build on every PR, and the deploy runs it again.
 4. Open a PR (draft, label `hold`, until the owner OKs the content). Merging deploys.
 
 **Scheduled posts.** A post dated in the future (Madrid time) is left out of the site, the
-homepage list, `/insights/` and the sitemap until its date. A daily deploy at about 06:05
-Madrid publishes the posts dated that day and logs them ("Published today: …"); a merged post
+homepage list, `/insights/` and the sitemap until its date. A daily deploy (about 06:05–07:05
+Madrid, later if GitHub is slow) publishes everything dated up to that day and logs the posts
+dated that day ("Published today: …"); a merged post
 needs nothing more. To see scheduled posts locally: `SHOW_SCHEDULED=1 npx @11ty/eleventy --serve`
 (that is `npm run preview`). CI and the deploy never set it.

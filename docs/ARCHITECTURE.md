@@ -47,7 +47,7 @@ robots.txt, style.css         # copied as-is
 - Built on a GitHub-hosted runner (`ubuntu-latest`) on every push to `main`; `_site` is copied to `/srv/accordant-web/_site` on `srv1055555` over SSH (rsync to `_site.new`, then swapped in). No self-hosted runner since 2026-12-20 (PR #22): a public repo must not reach a runner on the production server.
 - Every merge to `main` deploys accordant.eu. Content PRs wait as drafts with the `hold` label until the owner OKs the content; `hold-gate` is a required check and only admins update `main`.
 - Workflow: `.github/workflows/deploy.yml`
-- It also runs daily at 05:05 UTC (and by hand); a scheduled run only uploads when a post is dated today, and logs which.
+- It also runs daily at 05:05 UTC (and by hand) and always deploys, so a dropped scheduled run can't leave a post unpublished; it logs the posts dated that day.
 - Verification: the build itself (post checks), then `_site/index.html` starts with `<!DOCTYPE html>`, and `/insights/`, `sitemap.xml` and `robots.txt` exist. Copy text on the homepage is not checked, so it can change freely.
 - Never manually overwrite `_site/`. All changes must come through a successful workflow run.
 

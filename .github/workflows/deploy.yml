@@ -7,8 +7,9 @@ name: Build & Deploy
 on:
   push:
     branches: [main]
-  # Daily, so a post dated today goes live on its day (06:05 Madrid in winter; GitHub may
-  # start scheduled runs late). Skips the upload when no post is dated today.
+  # Daily, so a post goes live on its day (about 06:05 Madrid in winter, 07:05 in summer;
+  # GitHub may start scheduled runs late or drop one). Always deploys: a dropped run must not
+  # leave a post unpublished, and the next run publishes everything dated up to that day.
   schedule:
     - cron: '5 5 * * *'
   workflow_dispatch:
@@ -49,7 +50,6 @@ jobs:
           echo "Build verification passed"
 
       - name: Posts published today
-        id: today
         run: |
           set -e
           today=$(node lib/posts.js today)
@@ -58,12 +58,8 @@ jobs:
           else
             echo "No post dated today."
           fi
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -z "$today" ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
 
       - name: Deploy to server
-        if: steps.today.outputs.skip != 'true'
         env:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
