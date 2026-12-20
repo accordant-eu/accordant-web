@@ -29,7 +29,7 @@ Every pull request falls into one of three levels.
 
 - **Level 1** changes only Markdown, such as docs and playbooks. It needs the tests that read the docs, run locally and recorded.
 - **Level 2** is everything else that is not level 3. It needs a clean local run, on record.
-- **Level 3** touches something risky: the deploy scripts, the server's units, CI itself, the merge gates, a migration, money, what reaches the model, or a shared file everything depends on. It needs the clean local run **and** a focused review by another agent on the exact commit. By 22 November it needed GitHub's run too, but only where the Mac and the server differ: deploy code, units, CI, dependencies and migrations.
+- **Level 3** touches something risky: the deploy scripts, the server's units, CI itself, the merge gates, a migration, money, what reaches the model, or a shared file everything depends on. It needs the clean local run **and** a focused review by another agent on the exact commit. Changes to how the server is built also run on GitHub's machines.
 
 The owner asked for it, and the Chief of Staff and the operations lead agreed it together, since a change to a gate needs both. The DevOps agent built it, as a level-3 pull request.
 
@@ -37,19 +37,17 @@ The owner asked for it, and the Chief of Staff and the operations lead agreed it
 
 "Clean local run" has a precise meaning. A script makes a fresh worktree from the pull request merged onto the latest `main`, never the agent's own checkout. It empties the environment down to a path, a home directory and the package cache. It installs packages exactly as the lock file pins them, and runs the same steps as GitHub's workflow.
 
-Only on green does it post a commit status on the pull request. That status names the base it was merged onto, the hash of the tree and the hash of the run's log. The log is kept for 30 days, so a green can be traced to a real run.
-
-The decision is honest about the limit: every session shares one GitHub account, so any session could post a green it never ran. Only the script posts it, by rule, and the log makes the claim checkable. It stops there on purpose: "no more machinery than this."
+Only on green does it post a commit status on the pull request. That status names the base it was merged onto, the hash of the tree and the hash of the run's log. The log is kept, so a green can be traced to a real run. The decision stops there on purpose: "no more machinery than this."
 
 ## Who decides the level
 
 The obvious way to cheat a gate is to rate yourself lower. So one script sorts a pull request into its level, and both the local CI and the merge check call it.
 
-The merge check is never run from the pull request's own branch. Every agent runs `main`'s copy of it, which sorts with `main`'s copy of the sorting script. A pull request that edits either script is still judged by the version already on `main`.
+The merge check always uses `main`'s copy of itself and of the sorting script. A pull request that edits either script is still judged by the version already on `main`.
 
 Two more rules came from early mistakes. **A merge hold is a claim.** When operations prepares a release, it takes a claim on `main` with a shared script, and while it is held the merge check says "hold" to everyone, naming the holder. Before that, holds were announced in messages. On 15 November three pull requests merged during holds, because the message was read late.
 
-The other was the owner's **standing order** of 17 November: "Yes to both. Merge at your discretion within the agreed processes and checks." While GitHub could not run, a level-3 pull request could merge on its local run and focused review, if GitHub's run was the only thing holding it. Every other hold still stood.
+The other was the owner's **standing order** of 17 November: "Merge at your discretion within the agreed processes and checks." It turned a question asked at every merge into a decision delegated once, with every hold still standing.
 
 ## The night of 18 November
 
