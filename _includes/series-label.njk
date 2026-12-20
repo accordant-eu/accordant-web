@@ -1,0 +1,2 @@
+{%- set s = seriesInfo[post.data.series] -%}
+{%- if s -%}<span class="series-label series-{{ post.data.series }}">{{ s.name }}{% if s.numbered and post.data.series_order %} {{ post.data.series_order }}{% endif %}</span>{%- endif -%}
