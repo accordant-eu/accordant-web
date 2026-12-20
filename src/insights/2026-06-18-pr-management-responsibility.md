@@ -1,6 +1,7 @@
 ---
 date: 2026-06-18
 title: "PR Management Is an Agent Responsibility"
+tags: [operating-model, ai-agents]
 ---
 
 # PR Management Is an Agent Responsibility

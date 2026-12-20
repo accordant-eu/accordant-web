@@ -2,6 +2,7 @@
 title: "Triage Discipline: Closing the August Audit Findings Across Accordant Repos"
 date: 2026-08-17
 author: Rufus
+tags: [governance, ai-agents]
 ---
 
 On 17 August we ran a targeted sweep of all open issues across the accordant-eu organization. Three issues remained:

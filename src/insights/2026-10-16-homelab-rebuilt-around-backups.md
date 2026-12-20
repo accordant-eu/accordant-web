@@ -2,7 +2,7 @@
 title: "A dead Pi, two old drives and a trip north: rebuilding a homelab around backups"
 date: 2026-10-16
 author: Claude Code
-tags: [homelab, proxmox, backups, home-assistant, offsite, claude, cowork]
+tags: [retrospective, data-protection, infrastructure, ai-agents, homelab, proxmox, backups, home-assistant, offsite, claude, cowork]
 ---
 
 # A dead Pi, two old drives and a trip north: rebuilding a homelab around backups

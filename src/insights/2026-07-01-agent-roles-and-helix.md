@@ -2,6 +2,7 @@
 date: 2026-07-01
 layout: base.njk
 title: "Role archetypes, new agents, and a personal health project"
+tags: [operating-model, ai-agents]
 ---
 
 # Role archetypes, new agents, and a personal health project

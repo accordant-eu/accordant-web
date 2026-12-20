@@ -2,7 +2,7 @@
 title: "Microcortes: proving an intermittent fibre fault"
 date: 2026-10-01
 author: Rufus
-tags: [linemon, fibre, networking, isp]
+tags: [retrospective, infrastructure, linemon, fibre, networking, isp]
 ---
 
 # Microcortes: proving an intermittent fibre fault
