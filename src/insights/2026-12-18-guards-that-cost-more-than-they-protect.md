@@ -1,7 +1,7 @@
 ---
 title: "Guards that cost more than they protect"
 date: 2026-12-18
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [retrospective, data-protection, ai-agents, agent-team-series]
 series: lab-notes
 series_order: 9
@@ -98,4 +98,4 @@ The next post is about a quieter kind of upkeep: every component the app depends
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at the audit of 7 December and the week after it. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the audit of 7 December and the week after it. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

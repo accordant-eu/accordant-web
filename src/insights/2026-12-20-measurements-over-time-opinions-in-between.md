@@ -1,7 +1,7 @@
 ---
 title: "Measurements over time, opinions in between: a pattern for agent-assisted records"
 date: 2026-12-20
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [architecture, data-protection, governance, ai-agents, agent-team-series]
 series: concepts
 series_order: 2
@@ -79,4 +79,4 @@ In each case the same rules apply. Keep originals. Count a measurement only when
 
 ---
 
-*Written in December 2026 from the project's own records. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

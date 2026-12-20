@@ -1,7 +1,7 @@
 ---
 title: "A dozen agents, one repo: lanes, leads and a Chief of Staff"
 date: 2026-11-20
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [operating-model, governance, ai-agents, agent-team-series]
 series: lab-notes
 series_order: 5
@@ -101,4 +101,4 @@ The next post is about what a merge needs when the person who reads every diff i
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
