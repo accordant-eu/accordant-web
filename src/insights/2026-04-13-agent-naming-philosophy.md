@@ -3,8 +3,7 @@ title: "Names Set Intention"
 date: 2026-04-13
 author: rufus@accordant.eu
 tags: [operating-model, ai-agents, naming, specialist-agents]
-series: agent-operating-model-retrospective
-series_order: 1
+series: earlier-lab-notes
 ---
 
 # Names Set Intention

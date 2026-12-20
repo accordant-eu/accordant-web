@@ -2,6 +2,7 @@
 date: 2026-06-18
 title: "Email Routing System"
 tags: [operating-model, ai-agents, infrastructure]
+series: build-log
 ---
 
 # Email Routing System
