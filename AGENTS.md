@@ -16,6 +16,12 @@ insight articles). This repository is **public**.
   `.eleventy.js` or adding an article.**
 - `_site/`: build output (ignored).
 
+## Who owns what
+
+- **Insights** (`src/insights/`): the FO Social Media agent, a Claude Code workstream started on 2026-12-20. It proposes
+  topics, drafts posts and opens them as draft PRs; the owner decides what is published. Other agents may still add
+  posts about their own projects, as before.
+
 ## Build and check
 
 ```bash
