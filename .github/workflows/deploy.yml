@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write   # GitHub's identity token, exchanged for a short-lived Tailscale node (no stored secret)
 
 concurrency:
   group: accordant-web-production
@@ -59,9 +60,19 @@ jobs:
             echo "No post dated today."
           fi
 
+      # Deploy over the tailnet: Hostinger drops bursts of SSH logins from GitHub's public
+      # addresses. The runner joins as an ephemeral tag:ci node, which may reach the VPS on 22 only.
+      - name: Join the tailnet
+        uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
+        with:
+          oauth-client-id: ${{ vars.TS_OAUTH_CLIENT_ID }}
+          audience: ${{ vars.TS_AUDIENCE }}
+          tags: tag:ci
+          ping: ${{ vars.DEPLOY_TAILNET_HOST }}
+
       - name: Deploy to server
         env:
-          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_HOST: ${{ vars.DEPLOY_TAILNET_HOST }}
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           # The VPS's public host key, pinned so the deploy refuses an impostor host.
