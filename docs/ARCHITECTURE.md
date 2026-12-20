@@ -71,7 +71,8 @@ _includes/
 
 ## 4. Deployment
 
-- Self-hosted runner on `srv1055555`.
+- Built on a GitHub-hosted runner (`ubuntu-latest`) on every push to `main`; `_site` is copied to `/srv/accordant-web/_site` on `srv1055555` over SSH (rsync to `_site.new`, then swapped in). No self-hosted runner since 2026-12-20 (PR #22): a public repo must not reach a runner on the production server.
+- Every merge to `main` deploys accordant.eu. Content PRs wait as drafts with the `hold` label until the owner OKs the content; `hold-gate` is a required check and only admins update `main`.
 - Workflow: `.github/workflows/deploy.yml`
 - Verification step enforces that `_site/index.html` starts with `<!DOCTYPE html>` and contains the Case study section.
 - Never manually overwrite `_site/`. All changes must come through a successful workflow run.
