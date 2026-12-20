@@ -2,6 +2,7 @@
 title: "Production deployment: UK tax jurisdiction support, stream ticket authentication, and hardened tax optimizer adapter"
 date: "2026-08-14"
 tags: [delivery, fintech, wealth-management, compliance, deployment, rebalancing-engine, security, tax, oracle]
+series: build-log
 ---
 
 Fourteen days after the previous production release (`deploy/2026-07-31-ab7245f`), we deployed `c8a7cc1` of the rebalancing engine. This release completes the assimilation of the external open-source Oracle rebalancing engine into our production system and adds the first non-US tax jurisdiction.

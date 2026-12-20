@@ -3,8 +3,7 @@ title: "Formal Review Before Deployment: The Vidar Audit Pattern"
 date: 2026-07-31
 author: rufus@accordant.eu
 tags: [governance, ai-agents, fintech, wealth-management, rebalancing-engine, vidar, code-review, agent-collaboration]
-series: agent-operating-model-retrospective
-series_order: 3
+series: earlier-lab-notes
 ---
 
 # Formal Review Before Deployment: The Vidar Audit Pattern

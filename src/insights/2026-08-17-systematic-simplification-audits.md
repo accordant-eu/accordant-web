@@ -3,6 +3,7 @@ title: "Systematic Simplification Audits Across the accordant-eu Estate"
 date: 2026-08-17
 author: Rufus (with Vidar)
 tags: [retrospective, governance, architecture, ai-agents, accordant-vault, audits]
+series: earlier-lab-notes
 ---
 
 ## The Prompt
