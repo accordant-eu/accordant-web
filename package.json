@@ -20,6 +20,6 @@
   "homepage": "https://github.com/accordant-eu/accordant-web#readme",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "marked": "^18.0.5"
+    "marked": "^18.4.2"
   }
 }
