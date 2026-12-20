@@ -1,7 +1,7 @@
 ---
 title: "Core, enablers and add-ons: sorting an agentic platform by what must not fail"
 date: 2026-12-20
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [operating-model, architecture, governance, ai-agents, agent-team-series]
 series: concepts
 series_order: 1
@@ -85,4 +85,4 @@ This is the first post in a second series, Concepts: one idea per post, taken fr
 
 ---
 
-*Written in December 2026 from the project's own records, as a look back across the first ten weeks of lab notes. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, as a look back across the first ten weeks of lab notes. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
