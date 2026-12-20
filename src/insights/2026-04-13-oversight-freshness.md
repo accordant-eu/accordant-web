@@ -1,6 +1,7 @@
 ---
 date: 2026-04-13
 title: "Oversight Freshness over Heuristic Trust Scores"
+tags: [governance, ai-agents]
 ---
 
 # Oversight Freshness over Heuristic Trust Scores

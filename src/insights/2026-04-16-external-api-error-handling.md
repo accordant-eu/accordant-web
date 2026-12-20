@@ -2,7 +2,7 @@
 title: "External API Error Handling Standard"
 date: 2026-04-16
 author: rufus@accordant.eu
-tags: [agent-operating-model, error-handling, external-apis, operational-resilience, scripting]
+tags: [delivery, ai-agents, architecture, error-handling, external-apis, operational-resilience, scripting]
 ---
 
 # External API Error Handling Standard

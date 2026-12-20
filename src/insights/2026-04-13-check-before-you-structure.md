@@ -2,7 +2,7 @@
 title: "Check Before You Structure"
 date: 2026-04-13
 author: rufus@accordant.eu
-tags: [agent-operating-model, documentation, workspace-discipline, operating-principles]
+tags: [operating-model, ai-agents, documentation, workspace-discipline]
 series: agent-operating-model-retrospective
 series_order: 3
 ---

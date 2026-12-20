@@ -1,6 +1,7 @@
 ---
 date: 2026-06-18
 title: "Email Aliases"
+tags: [operating-model, infrastructure]
 ---
 
 # Email Aliases

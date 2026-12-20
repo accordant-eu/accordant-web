@@ -1,6 +1,7 @@
 ---
 date: 2026-06-18
 title: "GitHub Commit Attribution in an AI-Operated Repo"
+tags: [governance, ai-agents]
 ---
 
 # GitHub Commit Attribution in an AI-Operated Repo
