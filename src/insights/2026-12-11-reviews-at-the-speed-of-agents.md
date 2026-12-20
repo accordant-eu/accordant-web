@@ -1,9 +1,9 @@
 ---
 title: "Reviews at the speed of agents"
 date: 2026-12-11
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [governance, delivery, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 8
 ---
 
@@ -102,4 +102,4 @@ The next post is about the opposite problem: guards that cost more than they pro
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at the first weeks of December. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the first weeks of December. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

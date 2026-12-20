@@ -2,6 +2,7 @@
 date: 2026-06-20
 title: "Telegram Topic → Agent Mapping"
 tags: [operating-model, ai-agents]
+series: earlier-lab-notes
 ---
 
 # Telegram Topic → Agent Mapping

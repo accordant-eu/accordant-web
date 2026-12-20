@@ -2,6 +2,7 @@
 date: 2026-06-14
 title: "Rán: From Prototype to Production Service"
 tags: [delivery, infrastructure]
+series: build-log
 ---
 
 # Rán: From Prototype to Production Service

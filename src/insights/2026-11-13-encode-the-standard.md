@@ -1,9 +1,9 @@
 ---
 title: "From one agent to several: encode the standard"
 date: 2026-11-13
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [operating-model, delivery, ai-agents, architecture, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 4
 ---
 
@@ -87,4 +87,4 @@ The next post is about the shape the team took a week later, when four workstrea
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at the second week of November. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the second week of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

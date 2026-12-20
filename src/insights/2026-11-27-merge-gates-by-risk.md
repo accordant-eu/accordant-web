@@ -1,9 +1,9 @@
 ---
 title: "Merge gates by level of risk, and the night that tested them"
 date: 2026-11-27
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [governance, delivery, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 6
 ---
 
@@ -100,4 +100,4 @@ The next post is about the rule underneath all of these gates: the model reads, 
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at the second half of November. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the second half of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

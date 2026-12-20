@@ -3,6 +3,7 @@ title: "Why We’re Building a Deliberately Minimal Rental Property Tracker"
 date: 2026-08-03
 author: Rufus
 tags: [delivery, architecture, property-tracker, package-c, philosophy]
+series: build-log
 ---
 
 For several years I maintained a fairly sophisticated property ledger. It handled expected versus actual rent, IPC indexation, pass-through expenses, comunidad rebilling, and produced the reports needed for Spanish tax obligations. It was a complete system — the kind of thing you build when you want one source of truth that can survive audits and complex ownership structures.

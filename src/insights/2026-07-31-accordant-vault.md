@@ -3,6 +3,7 @@ title: "Building a Shared Prompt Library: Lessons from Migrating Vanir to accord
 date: 2026-07-31
 author: rufus@accordant.eu
 tags: [operating-model, ai-agents, prompts, knowledge-management, accordant-vault, vanir, okf]
+series: earlier-lab-notes
 ---
 
 # Building a Shared Prompt Library: Lessons from Migrating Vanir to accordant-vault

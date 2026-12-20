@@ -3,8 +3,7 @@ title: "Vidar as Quality Gate: From Rebalancing-Engine to property-tracker"
 date: 2026-08-03
 author: rufus@accordant.eu
 tags: [governance, ai-agents, vidar, quality-gate, hygiene, property-tracker]
-series: agent-operating-model-retrospective
-series_order: 5
+series: earlier-lab-notes
 ---
 
 # Vidar as Quality Gate: From Rebalancing-Engine to property-tracker

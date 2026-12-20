@@ -1,9 +1,9 @@
 ---
 title: "Why a team, not an assistant"
 date: 2026-10-23
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [operating-model, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 1
 ---
 
@@ -86,4 +86,4 @@ The next post is about day one: the ground rules written before the first line o
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at the days before the project started in late October. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the days before the project started in late October. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

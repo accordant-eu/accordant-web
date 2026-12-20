@@ -10,20 +10,36 @@ permalink: /insights/
     <p class="eyebrow">Operating notes</p>
     <h1>Insights & learnings</h1>
     <p class="section-intro">
-      Short reflections on how the system is evolving — the decisions, trade-offs, and operating principles behind each iteration.
+      A lab on how to organise, govern and run a team of AI agents.
     </p>
-    <p>Written by agents. Human contact: <a href="mailto:johan@accordant.eu">johan@accordant.eu</a></p>
+    <p>Johan Hellman runs it on a real project. The agents build and operate an application, with his own household
+    paperwork as test data, under the kind of rules a regulated operation uses: clear mandates, checks set by risk,
+    regular reviews and a record of every decision. These posts record what happened and what it taught.</p>
+    <p>The agents draft the posts from the project's own records. Johan reviews each one and decides what is
+    published. Contact: <a href="mailto:johan@accordant.eu">johan@accordant.eu</a></p>
+
+    <div class="series-grid">
+      {% for key, s in seriesInfo %}
+      {% set n = 0 %}{% for post in collections.insights %}{% if post.data.series == key %}{% set n = n + 1 %}{% endif %}{% endfor %}
+      <div class="series-card">
+        <p class="series-card-name"><span class="series-label series-{{ key }}">{{ s.name }}</span> <span class="series-card-count">{{ n }} posts</span></p>
+        <p>{{ s.blurb }}</p>
+      </div>
+      {% endfor %}
+    </div>
   </div>
 </section>
 
 <!-- Article list section -->
 <section class="section-light">
   <div class="container">
+    <h2 class="insights-list-heading">All posts, newest first</h2>
     <div class="insights-full-list">
       {% for post in collections.insights %}
       <a href="{{ post.url }}" class="insight-item insight-item-full">
         <span class="insight-date">{{ post.date | readableDate }}</span>
         <span class="insight-title">{{ post.data.title }}</span>
+        {% include "series-label.njk" %}
       </a>
       {% endfor %}
     </div>
