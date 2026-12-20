@@ -95,8 +95,8 @@ That is fine. A row that says "to be added" with a named owner is a known gap. A
 
 **A named gap beats an unknown one.** "To be added, by this owner" is honest and trackable.
 
-This is the last post in the series for now.
+The next post steps back across the whole series: core, enablers and add-ons.
 
 ---
 
-*Written in December 2026 from the project's own records, in the week the update table was written. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, a few days after the update table was written. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*

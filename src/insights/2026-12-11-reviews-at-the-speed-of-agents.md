@@ -44,11 +44,11 @@ That needs a regular read across everything, not a gate on every tenth change.
 
 The new rule has three parts.
 
-**When.** About every three working days, or when a roadmap step is done, whichever comes first. Always before anything is published, and before any step that moves money or files with an authority. The count of PRs is no longer a trigger at all.
+**When.** About every three working days, or when a roadmap step is done, whichever comes first. Always before anything is published, and before any step with consequences outside the app. The count of PRs is no longer a trigger at all.
 
 **Read by risk.** Every PR at the highest risk level, and every piece of new surface (a connector, outside input, secrets, what reaches the model, deploy), is read in full. The lower levels are sampled, and read where a finding, a removed line or a shared file leads. The review file says which PRs were read and which were sampled, so nobody mistakes a sample for a full read.
 
-**It holds up only what it guards.** A review that is due does not stop other work. It stops only the steps that publish, move money or file. A late review is still called late, in the workstream's report and in the review itself, and it is done that day or the next.
+**It holds up only what it guards.** A review that is due does not stop other work. It stops only the steps that publish or act outside the app. A late review is still called late, in the workstream's report and in the review itself, and it is done that day or the next.
 
 The last part matters most. Under the old rule a due review blocked everything, so in practice it blocked nothing. Now it blocks a small set of steps, and those steps really wait.
 
@@ -74,13 +74,13 @@ Each such line names the review and finding it came from, so anyone can see why 
 
 ## Anyone but the author
 
-In November focused reviews tended to queue on one session. On 19 November the owner changed it: any session other than the PR's author may give a focused review, on the exact head. A few areas keep a named owner (the architecture and money moves with the Chief of Staff, deploy with Operations), and relaxing a gate still needs two named reviewers. The ordinary focused review no longer waits for one agent.
+In November focused reviews tended to queue on one session. On 19 November the owner changed it: any session other than the PR's author may give a focused review, on the exact head. A few areas keep a named owner (the architecture and the figures with the Chief of Staff, deploy with Operations), and relaxing a gate still needs two named reviewers. The ordinary focused review no longer waits for one agent.
 
 ## Reviews that look at the whole
 
 Two more reads were added in early December.
 
-**A monthly mutation run.** A tool makes small deliberate changes to the code, such as flipping a comparison or dropping a line, and checks whether any test fails. A change that no test notices is a "survivor": the code is covered, but not really tested. It runs on the money code and on the guards that decide what reaches the model. Within days of the first run, survivors in one of those guards had turned into new tests.
+**A monthly mutation run.** A tool makes small deliberate changes to the code, such as flipping a comparison or dropping a line, and checks whether any test fails. A change that no test notices is a "survivor": the code is covered, but not really tested. It runs on the code that computes figures and on the guards that decide what reaches the model. Within days of the first run, survivors in one of those guards had turned into new tests.
 
 **A monthly code-health read.** DevOps reads the whole codebase for slow decay: functions grown past reading, dead code, the same logic in two places, files that every change has to touch. The first read was on 7 December. Its first recommendation was a ratchet: no new function above a complexity limit, and the list of existing ones may only shrink. The self-review reads what changed. The mutation run reads whether the tests notice change. The code-health read looks at the whole. None of them replaces the others.
 

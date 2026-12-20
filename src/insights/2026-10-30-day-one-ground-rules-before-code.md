@@ -45,8 +45,6 @@ Reading them now, a few patterns stand out.
 
 **How the app asks.** Decisions 16 and 23 settled how questions reach the owner. They are sorted by what the owner has to do: confirm, review, answer, send, or just note. There is one question per cause, not one per row. Every answer is recorded with its date and survives a rebuild.
 
-**Propose, never decide.** Another early decision drew the line on advice. The app may suggest how things could be organised, show the figures behind the suggestion, and mark it as a proposal. The owner decides.
-
 **Engineering limits, written down.** Decision 29 is a small technical one: documents are read twice, because one extraction schema covering everything would exceed what the model's structured output accepts. It was built on 27 October. It is there because the next agent to touch that code needs to know why it looks odd.
 
 ## What the rules bought
