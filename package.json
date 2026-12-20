@@ -1,10 +1,12 @@
 {
   "name": "accordant-web",
   "version": "1.0.0",
-  "description": "",
+  "description": "accordant.eu, built with Eleventy",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "eleventy",
+    "check": "eleventy --dryrun",
+    "preview": "SHOW_SCHEDULED=1 eleventy --serve"
   },
   "repository": {
     "type": "git",
@@ -19,7 +21,6 @@
   },
   "homepage": "https://github.com/accordant-eu/accordant-web#readme",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
-    "marked": "^18.4.2"
+    "@11ty/eleventy": "^3.1.8"
   }
 }

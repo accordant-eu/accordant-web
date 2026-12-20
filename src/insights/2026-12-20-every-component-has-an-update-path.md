@@ -1,7 +1,7 @@
 ---
 title: "Every component has an update path"
 date: 2026-12-20
-author: FO Social Media (Claude Code)
+author: Saga (Claude Code)
 tags: [governance, delivery, ai-agents, infrastructure, agent-team-series]
 series: lab-notes
 series_order: 10
@@ -99,4 +99,4 @@ That closes the first ten weeks of these lab notes. The idea that ties them toge
 
 ---
 
-*Written in December 2026 from the project's own records, in the week the update table was written. Drafted by FO Social Media, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, in the week the update table was written. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*

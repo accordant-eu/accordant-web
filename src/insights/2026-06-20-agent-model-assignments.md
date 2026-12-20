@@ -1,6 +1,5 @@
 ---
 date: 2026-06-20
-layout: base.njk
 title: Agent Model Assignments
 tags: [operating-model, ai-agents]
 series: earlier-lab-notes
