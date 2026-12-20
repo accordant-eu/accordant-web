@@ -1,12 +1,10 @@
 const { DateTime } = require("luxon");
+const { isPublished, checkPosts, ymd, todayMadrid, showScheduled } = require("./lib/posts.js");
 
 module.exports = function(eleventyConfig) {
   // Copy static assets
   eleventyConfig.addPassthroughCopy("style.css");
   eleventyConfig.addPassthroughCopy("robots.txt");
-
-  // Do NOT passthrough the insight markdown files.
-  // They must be processed as content so they get proper URLs + layouts.
 
   // Date filter
   eleventyConfig.addFilter("readableDate", dateObj => {
@@ -16,31 +14,18 @@ module.exports = function(eleventyConfig) {
   // First n items of an array (Nunjucks' built-in slice splits into groups instead)
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
 
-  // Collection for insights (sorted newest first)
-  // Exclude README.md and any non-article files
-  eleventyConfig.addCollection("insights", function(collectionApi) {
-    return collectionApi.getFilteredByGlob("src/insights/*.md")
-      .filter(item => !item.inputPath.endsWith("/README.md"))
-      .sort((a, b) => {
-        return b.date - a.date;
-      });
-  });
+  eleventyConfig.addFilter("isoDate", (d) => ymd(d));
 
-  // Force clean permalinks + article layout for insight markdown files
-  eleventyConfig.addGlobalData("eleventyComputed", {
-    permalink: (data) => {
-      if (data.page.inputPath.includes("/src/insights/")) {
-        const slug = data.page.fileSlug;
-        return `/insights/${slug}/`;
-      }
-      return data.permalink;
-    },
-    layout: (data) => {
-      if (data.page.inputPath.includes("/src/insights/")) {
-        return "article.njk";
-      }
-      return data.layout;
+  // Insights collection, newest first: only published posts (see lib/posts.js).
+  // The post check runs here, so a bad post fails the build with a clear message.
+  eleventyConfig.addCollection("insights", function(collectionApi) {
+    const posts = collectionApi.getFilteredByGlob("src/insights/*.md");
+    checkPosts(posts);
+    const scheduled = posts.filter((p) => ymd(p.date) > todayMadrid());
+    for (const p of scheduled) {
+      console.log(`[insights] scheduled ${ymd(p.date)}: ${p.fileSlug}${showScheduled ? " (shown: SHOW_SCHEDULED=1)" : ""}`);
     }
+    return posts.filter((p) => isPublished(p.date)).sort((a, b) => b.date - a.date);
   });
 
   return {

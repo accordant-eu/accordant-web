@@ -7,6 +7,12 @@ name: Build & Deploy
 on:
   push:
     branches: [main]
+  # Daily, so a post goes live on its day (about 06:05 Madrid in winter, 07:05 in summer;
+  # GitHub may start scheduled runs late or drop one). Always deploys: a dropped run must not
+  # leave a post unpublished, and the next run publishes everything dated up to that day.
+  schedule:
+    - cron: '5 5 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -37,16 +43,21 @@ jobs:
       - name: Verify build output
         run: |
           set -e
-          if ! head -1 _site/index.html | grep -q "<!DOCTYPE html>"; then
-            echo "ERROR: Built index.html is missing <!DOCTYPE html>"
-            head -5 _site/index.html
-            exit 1
-          fi
-          if ! grep -q "Two AI systems, one codebase" _site/index.html; then
-            echo "ERROR: Case study section missing from built index.html"
-            exit 1
-          fi
+          head -1 _site/index.html | grep -q "<!DOCTYPE html>" || { echo "ERROR: _site/index.html is missing <!DOCTYPE html>"; exit 1; }
+          for f in _site/insights/index.html _site/sitemap.xml _site/robots.txt; do
+            [ -s "$f" ] || { echo "ERROR: $f is missing"; exit 1; }
+          done
           echo "Build verification passed"
+
+      - name: Posts published today
+        run: |
+          set -e
+          today=$(node lib/posts.js today)
+          if [ -n "$today" ]; then
+            echo "Published today:"; printf '%s\n' "$today" | sed 's/^/  /'
+          else
+            echo "No post dated today."
+          fi
 
       - name: Deploy to server
         env:
