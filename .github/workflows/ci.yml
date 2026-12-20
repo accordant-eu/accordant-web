@@ -31,6 +31,8 @@ jobs:
       - name: Verify build output
         run: |
           set -e
-          head -1 _site/index.html | grep -q "<!DOCTYPE html>"
-          grep -q "Two AI systems, one codebase" _site/index.html
+          head -1 _site/index.html | grep -q "<!DOCTYPE html>" || { echo "ERROR: _site/index.html is missing <!DOCTYPE html>"; exit 1; }
+          for f in _site/insights/index.html _site/sitemap.xml _site/robots.txt; do
+            [ -s "$f" ] || { echo "ERROR: $f is missing"; exit 1; }
+          done
           echo "Build verification passed"

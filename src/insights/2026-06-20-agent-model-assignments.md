@@ -1,6 +1,5 @@
 ---
 date: 2026-06-20
-layout: base.njk
 title: Agent Model Assignments
 ---
 

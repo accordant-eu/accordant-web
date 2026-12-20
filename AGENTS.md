@@ -11,9 +11,10 @@ insight articles). This repository is **public**.
 - `src/`: the Eleventy input. `src/index.njk` is the home page; `src/insights/*.md` are the
   insight articles.
 - `_includes/`: layouts and partials. `style.css` and `robots.txt` are copied as-is.
-- `.eleventy.js`: collections, filters and the computed permalink/layout for insights.
-- `docs/ARCHITECTURE.md`: architecture rules and gotchas. **Read it before changing
-  `.eleventy.js` or adding an article.**
+- `.eleventy.js`: filters and the insights collection. `lib/posts.js`: the post checks and the
+  "published" rule. `src/insights/insights.11tydata.js`: layout and address of every post.
+- `docs/ARCHITECTURE.md`: how the build fits together. Read it before changing `.eleventy.js`,
+  `lib/` or the layouts.
 - `_site/`: build output (ignored).
 
 ## Build and check
@@ -24,15 +25,43 @@ npx @11ty/eleventy          # builds into _site/
 npx @11ty/eleventy --serve  # local preview
 ```
 
-The deploy workflow fails if `_site/index.html` lacks `<!DOCTYPE html>` or the case-study
-section, so check both after changing the home page or layouts.
+The build checks every post and stops with a list of problems (file and what's wrong) if one
+is off. CI runs the same build on every PR, and the deploy runs it again.
 
 ## Rules
 
 - **Every merge to `main` deploys the live site.** Open a PR for every change, but don't merge
   without the owner's OK on the content. New content starts as an internal-only draft.
 - Never commit client names, personal data, internal documents, hostnames, IPs or secrets.
-- Insight articles: date-prefixed filename, front matter with at least `title` and `date`, no
-  `layout` or `permalink` (they are computed). See `docs/ARCHITECTURE.md`.
+- Insight articles: follow "Add a post" below. It is the only recipe; nothing else in the repo
+  or in an agent's own notes overrides it.
 - Commit messages follow Conventional Commits: `type(scope): description`.
 - Work on a branch named after your tool (`claude/…`, `codex/…`, `cursor/…`, `antigravity/…`).
+
+## Add a post
+
+1. Create `src/insights/YYYY-MM-DD-slug.md`. Only this folder is published. The date in the
+   filename is the publication date; the slug (lowercase letters, digits, hyphens) becomes the
+   address `/insights/<slug>/`. Never rename a published post: its address would change.
+2. Front matter:
+   ```yaml
+   ---
+   title: "The title"
+   date: 2026-12-20            # same date as the filename
+   author: Rufus               # optional
+   tags: [homelab, backups]    # optional; a list of lowercase-hyphen words
+   series: agent-team          # optional; the series name
+   series_order: 3             # optional; a whole number
+   ---
+   ```
+   Never set `layout` or `permalink`: every post gets them from `src/insights/insights.11tydata.js`.
+3. Check: `npm ci` once, then `npm run build`. It lists every problem with the file name and
+   stops; fix them and run it again. `npm run preview` serves the site at http://localhost:8080
+   with scheduled posts included.
+4. Open a PR (draft, label `hold`, until the owner OKs the content). Merging deploys.
+
+**Scheduled posts.** A post dated in the future (Madrid time) is left out of the site, the
+homepage list, `/insights/` and the sitemap until its date. A daily deploy at about 06:05
+Madrid publishes the posts dated that day and logs them ("Published today: …"); a merged post
+needs nothing more. To see scheduled posts locally: `SHOW_SCHEDULED=1 npx @11ty/eleventy --serve`
+(that is `npm run preview`). CI and the deploy never set it.

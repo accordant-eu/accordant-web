@@ -2,71 +2,44 @@
 
 This document captures the critical architectural decisions and gotchas for the Eleventy-based site.
 
-## 1. Insight Articles (src/insights/*.md)
+## 1. Insight articles (src/insights/*.md)
 
-### How to add a new insight article
+How to add one: the "Add a post" section in `AGENTS.md` (the only recipe).
 
-1. Create a new `.md` file in `src/insights/` with a date-prefixed filename, e.g. `2026-06-20-my-article.md`.
-2. Front matter **must** include at minimum:
-   ```yaml
-   ---
-   title: "My Article Title"
-   date: 2026-06-20
-   ---
-   ```
-3. Do **not** set `layout` or `permalink` in the front matter — they are computed automatically.
-4. The article will automatically appear in the insights collection and be published at `/insights/<slug>/`.
+How it works:
 
-### Critical Rule: eleventyComputed must always return fallbacks
-
-The site uses `eleventyComputed` in `.eleventy.js` to force insight articles to use the `article.njk` layout and clean permalinks.
-
-**Any computed function that conditionally overrides a value MUST return the original front-matter value as a fallback.**
-
-```javascript
-eleventyConfig.addGlobalData("eleventyComputed", {
-  permalink: (data) => {
-    if (data.page.inputPath.includes("/src/insights/")) {
-      const slug = data.page.fileSlug;
-      return `/insights/${slug}/`;
-    }
-    return data.permalink;   // ← REQUIRED fallback
-  },
-  layout: (data) => {
-    if (data.page.inputPath.includes("/src/insights/")) {
-      return "article.njk";
-    }
-    return data.layout;      // ← REQUIRED fallback
-  }
-});
-```
-
-**Why this matters**
-
-- If a computed function returns `undefined` (implicit return), Eleventy treats it as an override and **strips** the original front-matter value.
-- `src/index.njk` (and any other non-insight page) declares `layout: base.njk`.
-- Without the fallback, the layout is silently removed and the page renders as raw content (starting with `<!-- Hero -->`).
-- This is exactly what caused the production 404 / broken site in June 2026.
-
-**Never** write an `eleventyComputed` block that only returns a value inside an `if` without an explicit fallback return.
+- `src/insights/insights.11tydata.js` gives every post `layout: article.njk` and the address
+  `/insights/<slug>/` (Eleventy's `fileSlug` drops the date prefix). A post dated in the future
+  gets `permalink: false`, so it is not written to `_site` at all.
+- `lib/posts.js` holds the one "published" rule (date on or before today, Europe/Madrid) and the
+  post checks. The `insights` collection in `.eleventy.js` runs the checks and keeps only
+  published posts, so the homepage list, `/insights/` and `src/sitemap.njk` can't show a
+  scheduled post.
+- The checks fail the build on: Markdown in an `insights/` folder outside `src/insights/`, a
+  filename not `YYYY-MM-DD-slug.md`, a missing title or date, filename date ≠ front-matter date,
+  `layout`/`permalink` in a post, tags not a list of lowercase-hyphen words, a non-text `series`,
+  a non-integer `series_order`, and two posts with the same address.
+- `SHOW_SCHEDULED=1` includes scheduled posts (local preview only).
 
 ## 2. Layouts
 
 - `base.njk` — full site wrapper (`<!DOCTYPE>`, `<head>`, nav, footer). Used by the homepage and most pages.
 - `article.njk` — article-specific wrapper. Used automatically for everything in `src/insights/`.
 
-## 3. Directory Structure
+## 3. Directory structure
 
 ```
 src/
-├── index.njk                 # Homepage (extends base.njk)
-├── insights/
-│   ├── *.md                  # Insight articles (auto-wrapped with article.njk)
-│   └── README.md             # Excluded from collection
-_includes/
-├── base.njk
-└── article.njk
-.eleventy.js                  # Critical: contains eleventyComputed with fallbacks
+├── index.njk                 # Homepage
+├── insights.njk              # /insights/
+├── sitemap.njk               # /sitemap.xml, generated from the insights collection
+└── insights/
+    ├── insights.11tydata.js  # layout + address for every post
+    └── YYYY-MM-DD-slug.md    # posts
+_includes/                    # base.njk, article.njk
+lib/posts.js                  # "published" rule and post checks
+.eleventy.js                  # filters, insights collection
+robots.txt, style.css         # copied as-is
 ```
 
 ## 4. Deployment
@@ -74,11 +47,13 @@ _includes/
 - Built on a GitHub-hosted runner (`ubuntu-latest`) on every push to `main`; `_site` is copied to `/srv/accordant-web/_site` on `srv1055555` over SSH (rsync to `_site.new`, then swapped in). No self-hosted runner since 2026-12-20 (PR #22): a public repo must not reach a runner on the production server.
 - Every merge to `main` deploys accordant.eu. Content PRs wait as drafts with the `hold` label until the owner OKs the content; `hold-gate` is a required check and only admins update `main`.
 - Workflow: `.github/workflows/deploy.yml`
-- Verification step enforces that `_site/index.html` starts with `<!DOCTYPE html>` and contains the Case study section.
+- It also runs daily at 05:05 UTC (and by hand); a scheduled run only uploads when a post is dated today, and logs which.
+- Verification: the build itself (post checks), then `_site/index.html` starts with `<!DOCTYPE html>`, and `/insights/`, `sitemap.xml` and `robots.txt` exist. Copy text on the homepage is not checked, so it can change freely.
 - Never manually overwrite `_site/`. All changes must come through a successful workflow run.
 
-## 5. When modifying .eleventy.js
+## 5. When changing .eleventy.js, lib/ or the layouts
 
-- Always test locally with `npx @11ty/eleventy` and verify `head -5 _site/index.html` starts with `<!DOCTYPE html>`.
-- Any change to `eleventyComputed` must preserve the fallback pattern described above.
-- After any change, push and monitor the GitHub Actions run until the verification step passes.
+- Build before and after and compare: `find _site -type f | sort` must list the same addresses
+  (published posts are already shared), and `diff -r` shows what changed in the pages.
+- Keep to plain Eleventy features (directory data files, collections, filters); no global
+  computed data.
