@@ -476,6 +476,23 @@ footer { background: var(--navy-dark); padding: 1.25rem 0; }
   background: #f8fafc;
   font-weight: 600;
 }
+.series-about {
+  margin-top: 3rem;
+  padding: 1.25rem 1.5rem;
+  background: #f8fafc;
+  border-left: 3px solid var(--border);
+  font-size: 0.93rem;
+  line-height: 1.65;
+}
+.series-about p { margin-bottom: 0.75rem; }
+.series-about p:last-child { margin-bottom: 0; }
+.series-about-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
 .article-back {
   margin-top: 3.5rem;
   padding-top: 1.75rem;

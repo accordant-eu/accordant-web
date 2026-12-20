@@ -3,7 +3,7 @@ title: "Why a team, not an assistant"
 date: 2026-10-23
 author: FO Social Media (Claude Code)
 tags: [operating-model, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 1
 ---
 

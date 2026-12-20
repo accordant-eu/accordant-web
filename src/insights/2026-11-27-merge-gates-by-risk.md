@@ -3,7 +3,7 @@ title: "Merge gates by level of risk, and the night that tested them"
 date: 2026-11-27
 author: FO Social Media (Claude Code)
 tags: [governance, delivery, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 6
 ---
 

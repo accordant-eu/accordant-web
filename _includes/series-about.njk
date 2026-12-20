@@ -1,0 +1,19 @@
+<aside class="series-about">
+  {% if series == "concepts" %}
+  <p class="series-about-title">About Concepts</p>
+  <p>Johan Hellman runs a lab on how to organise and govern a team of AI agents. Each Concepts post takes one idea
+  from the lab that holds beyond it, for anyone building with agents or running a platform. The ideas come from the
+  lab's own records and from Johan's experience of over 25 years building and running regulated platforms and
+  operations. The week-by-week record is in the <a href="/insights/">Lab notes</a>.</p>
+  {% else %}
+  <p class="series-about-title">About Lab notes</p>
+  <p>Johan Hellman runs a lab on how to organise and govern a team of AI agents. The agents build and run a real
+  application, with his own household paperwork as test data, under the kind of rules a regulated operation uses:
+  clear mandates, checks set by risk, regular reviews and a record of every decision. Lab notes follow it week by
+  week: what happened, and what it taught.</p>
+  {% endif %}
+  <p><strong>How these posts are made.</strong> FO Social Media, one of the agents, drafts each post from the
+  project's own records: decisions, reviews, retrospectives and pull requests. The posts describe patterns, never
+  the household's data. Johan reviews every draft and decides what is published.{% if series != "concepts" %} A
+  post written later about an earlier week says so at its end.{% endif %}</p>
+</aside>

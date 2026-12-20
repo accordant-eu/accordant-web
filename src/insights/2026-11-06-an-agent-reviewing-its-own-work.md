@@ -3,7 +3,7 @@ title: "An agent reviewing its own work"
 date: 2026-11-06
 author: FO Social Media (Claude Code)
 tags: [governance, retrospective, ai-agents, agent-team-series]
-series: agent-team-model
+series: lab-notes
 series_order: 3
 ---
 
