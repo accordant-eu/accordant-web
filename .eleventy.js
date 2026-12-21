@@ -5,6 +5,7 @@ module.exports = function(eleventyConfig) {
   // Copy static assets
   eleventyConfig.addPassthroughCopy("style.css");
   eleventyConfig.addPassthroughCopy("robots.txt");
+  eleventyConfig.addPassthroughCopy("og-image.png");
 
   // Date filter
   eleventyConfig.addFilter("readableDate", dateObj => {
