@@ -66,7 +66,10 @@ is off. CI runs the same build on every PR, and the deploy runs it again.
 3. Check: `npm ci` once, then `npm run build`. It lists every problem with the file name and
    stops; fix them and run it again. `npm run preview` serves the site at http://localhost:8080
    with scheduled posts included.
-4. Open a PR (draft, label `hold`, until the owner OKs the content). Merging deploys.
+4. Open a PR (draft, label `hold`, until the owner OKs the content) with the review sheet as its body:
+   `gh pr create --draft --label hold --template post.md`. Fill in every section: the claims and their
+   sources, what's new, the lines to read closely and the review tier. The owner reviews the sheet, not the
+   prose. Merging deploys.
 
 **Scheduled posts.** A post dated in the future (Madrid time) is left out of the site, the
 homepage list, `/insights/` and the sitemap until its date. A daily deploy (about 06:05–07:05
