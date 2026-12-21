@@ -1,0 +1,74 @@
+<!--
+Review sheet for an insight post. Use it for every PR that adds or changes a post:
+  gh pr create --draft --label hold --template post.md
+It lets the owner review the post's claims and risks instead of rereading its prose.
+This repo is public: describe sources by kind ("house rules, section 5", "the content method",
+"the deploy incident review"), never by private path, session id or internal link.
+-->
+
+## Post
+
+- **Title:**
+- **Series and number:** <!-- Lab notes 12 / Concepts 3 / none -->
+- **Date:** <!-- and whether it is backdated -->
+- **Tags:**
+- **Review tier:** light / close <!-- see "Review tier" below -->
+
+## Who did what
+
+| Layer | Who | For this post |
+|---|---|---|
+| Intent | Owner | <!-- the question or request the post answers, and who asked --> |
+| Material | The lab's records | <!-- which kinds of record it draws on --> |
+| Drafting | <!-- agent --> | <!-- structure and wording --> |
+| Checking | Agent and owner | <!-- see "Checks" --> |
+| Judgment | Owner | <!-- the owner's take: written / to write / not needed, and where it sits in the post --> |
+| Accountability | Owner | Publishes it under the site's name |
+
+## Claims
+
+Every statement of fact or lesson a reader could check or disagree with, in the order they appear.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| 1 |  |  | checked / from memory: check / opinion |
+
+<!-- "from memory: check" marks a claim the agent recalls but could not tie to a record. The owner reads those first. -->
+
+## What's new
+
+<!-- What this post says that no earlier post has said. If the answer is "little", say so. -->
+
+## Lines to read closely
+
+| Line (short quote) | Why |
+|---|---|
+|  | <!-- might be wrong / sensitive / tone / close to the attack surface / touches the owner's employment --> |
+
+## Checks
+
+- [ ] Household-term check passes on the post's text
+- [ ] Read by eye for the content method's rules: no household data, no attack surface, honest dates, stand-alone
+- [ ] `npm run build` passes (post checks included)
+- [ ] Provenance note below, if the post is tagged `fintech`, `wealth-management` or `regulated-by-design`
+
+## Provenance note
+
+<!-- Only for the tags above: where each idea comes from (public knowledge, the lab's own records, the owner's
+long-standing public experience). Nothing non-public from the current employer; nothing from a former
+employer's work. Otherwise write "Not needed". -->
+
+## Owner's edits
+
+<!-- Filled in after the owner's read: what the owner changed and why. These are the drafting lessons. -->
+
+---
+
+### Review tier
+
+- **Light:** a lab note about the lab's own work, with no finance, no mention of the owner's employment, and
+  nothing about health or property beyond naming them. The owner reads the claims marked "check" and the
+  close-reading lines.
+- **Close:** anything tagged `fintech`, `wealth-management` or `regulated-by-design`; any mention of the owner's
+  employment or role; any claim about another person's or company's work; the first post of a new format. The
+  owner reads the provenance note first, then the whole post.
