@@ -58,8 +58,10 @@ is off. CI runs the same build on every PR, and the deploy runs it again.
    tags: [homelab, backups]    # optional; a list of lowercase-hyphen words
    series: agent-team          # optional; the series name
    series_order: 3             # optional; a whole number
+   description: "One line."   # optional; at most 200 characters, shown in search and link previews
    ---
    ```
+   Without `description`, the first paragraph of the post is used, cut to about 200 characters.
    Never set `layout` or `permalink`: every post gets them from `src/insights/insights.11tydata.js`.
 3. Check: `npm ci` once, then `npm run build`. It lists every problem with the file name and
    stops; fix them and run it again. `npm run preview` serves the site at http://localhost:8080

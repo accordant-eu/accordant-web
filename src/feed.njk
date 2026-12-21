@@ -1,0 +1,26 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Accordant Insights</title>
+  <subtitle>A lab on how to organise, govern and run a team of AI agents.</subtitle>
+  <link href="https://accordant.eu/feed.xml" rel="self" />
+  <link href="https://accordant.eu/insights/" />
+  <id>https://accordant.eu/insights/</id>
+  <author><name>Johan Hellman</name></author>
+  {%- set latest = collections.insights | first %}
+  <updated>{{ (latest.date | isoDate) if latest else "2026-01-01" }}T00:00:00Z</updated>
+{%- for post in collections.insights | head(30) %}
+  <entry>
+    <title>{{ post.data.title | escape }}</title>
+    <link href="https://accordant.eu{{ post.url }}" />
+    <id>https://accordant.eu{{ post.url }}</id>
+    <published>{{ post.date | isoDate }}T00:00:00Z</published>
+    <updated>{{ post.date | isoDate }}T00:00:00Z</updated>
+    {%- if post.data.author %}<author><name>{{ post.data.author | escape }}</name></author>{% endif %}
+    <summary>{{ post.data.description | escape }}</summary>
+  </entry>
+{%- endfor %}
+</feed>
