@@ -83,6 +83,10 @@ By the evening the method was written down, in one place every agent can read:
 
 **Keep the decision with the owner, and the work with the agent.** The owner spent the day on choices only they could make: the message, the limits, the name. The agent did the rest.
 
+## Further reading
+
+- [Tim Dettmers, "Use Agents or Be Left Behind?"](https://timdettmers.com/2026/01/13/use-agents-or-be-left-behind/) (January 2026). Real work keeps producing design decisions, so short bursts of autonomy with a person's feedback beat full autonomy, and some work will always need a person's preferences and taste. That is the split the day settled on: the decisions with the owner, the work with the agent.
+
 ---
 
-*Written on 20 December 2026, the day it describes, from the project's own records. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written on 20 December 2026, the day it describes, from the project's own records. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

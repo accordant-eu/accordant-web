@@ -91,6 +91,10 @@ None of these is clever. Each is a sentence that cost someone an evening to lear
 
 The next post is about how the team reviews its own work when it merges dozens of pull requests a day: reviews at the speed of agents.
 
+## Further reading
+
+- [Anthropic, "How we built our multi-agent research system"](https://www.anthropic.com/engineering/built-multi-agent-research-system) (June 2025). To protect user privacy, the team traced agents' decision patterns without reading the contents of individual conversations, and still found the causes of failures. The same move as debugging from shapes only.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at late November and the first days of December. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at late November and the first days of December. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

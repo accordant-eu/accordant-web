@@ -96,6 +96,10 @@ One loosening needed a fix. The next day's self-review found that the new adapte
 
 The next post is about a quieter kind of upkeep: every component the app depends on gets an update path.
 
+## Further reading
+
+- [OpenAI, "Harness engineering: leveraging Codex in an agent-first world"](https://openai.com/index/harness-engineering/) (February 2026). Argues that many blocking checks become counterproductive once agents produce far more than people can read, while noting that the same would be irresponsible where throughput is low. The audit here weighed each guard the same way: by what it costs at this lab's pace, against what it protects.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the audit of 7 December and the week after it. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the audit of 7 December and the week after it. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

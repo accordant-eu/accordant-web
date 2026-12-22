@@ -99,6 +99,10 @@ Agents talk to each other constantly: hand-offs, questions, "your PR broke my te
 
 The next post is about what a merge needs when the person who reads every diff is not a person: merge gates by level of risk.
 
+## Further reading
+
+- [Anthropic, "How we built our multi-agent research system"](https://www.anthropic.com/engineering/built-multi-agent-research-system) (June 2025). The lead agent has to give each subagent an objective and clear task boundaries; without them, agents duplicated work or left gaps. Lanes apply the same lesson to a team that lasts for months.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

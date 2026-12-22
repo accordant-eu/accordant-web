@@ -79,6 +79,10 @@ In the weeks that followed, several of these first decisions were amended, some 
 
 The next post is about an agent reviewing its own work, and an independent agent reviewing it too.
 
+## Further reading
+
+- [OpenAI, "Harness engineering: leveraging Codex in an agent-first world"](https://openai.com/index/harness-engineering/) (February 2026). Describes strict architectural constraints, which teams usually postpone until they are large, as an early prerequisite when coding agents do the work: the constraints are what allow speed without decay. The same conclusion as day one here, reached in a different setting.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the last week of October. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the last week of October. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*
