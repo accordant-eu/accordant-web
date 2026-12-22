@@ -36,19 +36,27 @@ The way through is to stop asking who wrote it, as if a piece of work had one ma
 | **Intent** | The person | Why the piece exists, and the question it answers |
 | **Material** | The person's own work | The records, incidents, data and decisions it draws on. Never invented |
 | **Drafting** | The agent | Structure, wording, recall from the material |
-| **Checking** | Both | Automated checks, then a human read |
+| **Checking** | Agreed checks | Run by tools and other agents; the person sets what they are and reads what they flag |
 | **Judgment** | The person | What it means, what they now believe, what they would do differently |
 | **Accountability** | The person | They stand behind it in public |
 
-The agent owns the middle. The person owns both ends. That is the whole idea, and most of what goes wrong with AI-assisted work is one of the ends being handed over too.
+The agent owns the middle. The person owns both ends: intent, judgment and accountability. Material comes from their own work, and the checks are ones they have agreed to.
 
-When a person hands over **intent**, the piece answers a question nobody asked. When they hand over **material**, the agent fills the gaps with plausible detail, and plausible detail is how false claims get published. When they hand over **judgment**, the piece ends with a conclusion the person never reached. Each of these can look fine on the page. None of them is the person's work.
+What goes wrong is rarely the agent drafting. It is the work having no agreed frame. Without a stated intent, the piece answers a question nobody asked. Without real material, the agent fills the gaps with plausible detail, and plausible detail is how false claims get published. Without the person's judgment, the piece ends with a conclusion nobody reached.
 
-The same split explains a lot of the unease about coding with agents. Typing code was never the scarce part. Deciding what the code is for, what it must never do and whether it is right was. Letting an agent type is delegation. Letting it decide, unchecked, is abdication with extra steps.
+## Another layer, not a lost author
+
+Software has been here before. The first computers were programmed by wiring logic by hand. Then came machine code, assembly, compiled languages, interpreted languages, frameworks and libraries. Each layer took the person writing the program further from the bare metal, and each one lost some context on the way down. A programmer today does not know which instructions the chip will run, and mostly does not need to. The productivity gained outweighed what was lost, every time.
+
+What made each layer trustworthy was not that someone checked every step by hand. It was that people agreed how to work at that layer: languages with defined meaning, compilers that refuse what is invalid, tests, code review, and shared practices such as clean code. The checks were built into the way of working.
+
+Agents are the next layer. Code written by an agent is still an expression of someone's intent, built within agreed boundaries and passed through agreed checks. The new part is that some of those checks can now be agents too: one agent writes a change, another tries to break it, the tests and the rules decide. That is a large part of what this lab experiments with.
+
+Through all of these layers, one thing has not moved. Intent, judgment and accountability stay with the person the work is for. The same holds for writing. An agent drafting a post is a layer between the author's intent and the page, not a replacement for the author.
 
 ## Review that stays a review
 
-If the person owns checking and judgment, their review has to be real. Rereading polished prose is a poor way to do it, because polish is exactly what makes errors easy to miss.
+Agreed checks catch what can be checked mechanically. The person's own read still has to be real, because it is where judgment comes in. Rereading polished prose is a poor way to do it, because polish is exactly what makes errors easy to miss.
 
 What works better is to review the claims, not the sentences. On this site, every draft now arrives with a one-page review sheet:
 
