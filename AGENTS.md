@@ -71,6 +71,12 @@ is off. CI runs the same build on every PR, and the deploy runs it again.
    sources, what's new, the lines to read closely and the review tier. The owner reviews the sheet, not the
    prose. Merging deploys.
 
+**Outside references.** Before drafting, look for published work by others on the post's topic. Use what
+supports, sharpens or contradicts the post, not decoration: usually one to three references. Read each source
+in full, name its author, link to the original, paraphrase rather than quote (at most one short quote), and say
+where the post disagrees. List each one in the review sheet's "Outside references" section. A post that cites
+others gets a close review.
+
 **Scheduled posts.** A post dated in the future (Madrid time) is left out of the site, the
 homepage list, `/insights/` and the sitemap until its date. A daily deploy (about 06:05–07:05
 Madrid, later if GitHub is slow) publishes everything dated up to that day and logs the posts

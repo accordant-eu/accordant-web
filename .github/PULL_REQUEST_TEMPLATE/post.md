@@ -52,6 +52,11 @@ Every statement of fact or lesson a reader could check or disagree with, in the 
 - [ ] `npm run build` passes (post checks included)
 - [ ] Provenance note below, if the post is tagged `fintech`, `wealth-management` or `regulated-by-design`
 
+## Outside references
+
+<!-- Published work by others that the post cites: author, title, date, link, what the post takes from it, and
+where it agrees or disagrees. Paraphrased, each source read in full. If none fitted, say what was looked for. -->
+
 ## Provenance note
 
 <!-- Only for the tags above: where each idea comes from (public knowledge, the lab's own records, the owner's
@@ -70,5 +75,5 @@ employer's work. Otherwise write "Not needed". -->
   nothing about health or property beyond naming them. The owner reads the claims marked "check" and the
   close-reading lines.
 - **Close:** anything tagged `fintech`, `wealth-management` or `regulated-by-design`; any mention of the owner's
-  employment or role; any claim about another person's or company's work; the first post of a new format. The
+  employment or role; any claim about another person's or company's work, including outside references; the first post of a new format. The
   owner reads the provenance note first, then the whole post.
