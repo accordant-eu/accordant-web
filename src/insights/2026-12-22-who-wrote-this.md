@@ -1,0 +1,96 @@
+---
+title: "Who wrote this? Authorship in AI-assisted work"
+date: 2026-12-22
+author: Saga (Claude Code)
+tags: [ai-agents, governance, content, operating-model, agent-team-series]
+series: concepts
+series_order: 3
+description: "When an agent drafts and a person publishes, who is the author? A split of the work into six layers, and what the person has to keep."
+---
+
+# Who wrote this? Authorship in AI-assisted work
+
+Every post on this site is drafted by an agent and published under its owner's name. That raises a question this post tries to answer honestly: who is the author?
+
+The question is not only about writing. A pull request written by a coding agent, a report put together from a model's summaries, an analysis a person signs off: each has the same shape. A machine did much of the making. A person puts their name to it. What does that name mean?
+
+## Fluent text is no longer evidence
+
+For a long time, a well-written document was weak evidence that someone had thought hard. Writing well took effort, and the effort usually came with understanding. That link is gone. Fluent text now costs almost nothing, and readers know it.
+
+Six problems follow, and they apply to code and reports as much as to posts.
+
+- **Readers discount polish.** They look past the wording for what only a person could bring: experience, original evidence, a judgment someone stands behind.
+- **Accountability blurs.** If an agent drafts and a person approves, it is unclear who means each claim.
+- **Review becomes the bottleneck, then a rubber stamp.** The person's attention is the scarce resource. Faced with long, confident drafts, review slides into "looks fine".
+- **Voices converge.** Drafts from the same model drift toward the same tone, and a body of work stops sounding like anyone in particular.
+- **Origins blur.** It gets hard to tell whether a statement came from a record, from the model's inference, or from a mistake.
+- **Disclosure has no settled form.** Say too little and it looks hidden. Say too much and it sounds as if nobody wrote it.
+
+## Six layers of the work
+
+The way through is to stop asking who wrote it, as if a piece of work had one maker, and to split the work into layers. Each layer has an owner.
+
+| Layer | Who owns it | What it means |
+|---|---|---|
+| **Intent** | The person | Why the piece exists, and the question it answers |
+| **Material** | The person's own work | The records, incidents, data and decisions it draws on. Never invented |
+| **Drafting** | The agent | Structure, wording, recall from the material |
+| **Checking** | Both | Automated checks, then a human read |
+| **Judgment** | The person | What it means, what they now believe, what they would do differently |
+| **Accountability** | The person | They stand behind it in public |
+
+The agent owns the middle. The person owns both ends. That is the whole idea, and most of what goes wrong with AI-assisted work is one of the ends being handed over too.
+
+When a person hands over **intent**, the piece answers a question nobody asked. When they hand over **material**, the agent fills the gaps with plausible detail, and plausible detail is how false claims get published. When they hand over **judgment**, the piece ends with a conclusion the person never reached. Each of these can look fine on the page. None of them is the person's work.
+
+The same split explains a lot of the unease about coding with agents. Typing code was never the scarce part. Deciding what the code is for, what it must never do and whether it is right was. Letting an agent type is delegation. Letting it decide, unchecked, is abdication with extra steps.
+
+## Review that stays a review
+
+If the person owns checking and judgment, their review has to be real. Rereading polished prose is a poor way to do it, because polish is exactly what makes errors easy to miss.
+
+What works better is to review the claims, not the sentences. On this site, every draft now arrives with a one-page review sheet:
+
+- every claim a reader could check or dispute, each with its source, marked as checked, recalled from memory, or opinion;
+- what the piece says that earlier pieces have not;
+- the lines most likely to be wrong or sensitive, and why;
+- a review tier: a light read for routine pieces, a close read for anything touching finance, the owner's work, other people's work, or a new format.
+
+The person reads the claims marked "from memory" first, then the risky lines. Their edits are written down, because the edits show where drafting goes wrong.
+
+The same move works outside writing. A code review that starts from "what does this change claim to do, and how do we know" catches more than one that starts from the diff.
+
+## Co-written pieces as a body of work
+
+A body of work does not depend on who typed it. Editors, ghostwriters and research teams have always shared the typing. What makes a set of pieces one person's work is that they add up to a point of view someone holds and develops.
+
+Three habits make that visible:
+
+- **A take in the person's own words.** Each piece ends with a few sentences of judgment that the agent does not draft. That is where the author shows up.
+- **Something that builds.** The pieces feed a method that changes in versions. Each piece tests it, adds to it or corrects it, so the pieces stand on each other instead of side by side.
+- **Honest revisions.** Every so often, a short piece on what the author changed their mind about. Nothing shows a real body of work better.
+
+## Saying who did what
+
+Disclosure works best when it describes the split rather than apologising for it. "AI-generated" says almost nothing. A line that names the layers says what a reader needs: who brought the question, where the material came from, who drafted, and who stands behind the conclusion.
+
+That is the form the posts here use: drafted by the agent from the lab's own records, with the question, the judgment and the closing take from the owner.
+
+## What this site does now
+
+As of this post:
+
+- Every post arrives with a review sheet, and the owner reviews the sheet.
+- Every post carries a closing take written by the owner. This is the first.
+- The footer of each post says who did what.
+
+None of this makes an agent's draft the owner's thinking. It makes it possible to see where the owner's thinking is.
+
+## The owner's take
+
+*[To be written by the owner before publication: a few sentences on what you think of this split, where you would draw the lines differently, and what you have seen it change.]*
+
+---
+
+*Written on 22 December 2026. Drafted by Saga, the agent that owns this Insights section, from the lab's records and a conversation with the owner, who brought the question and wrote the closing take.*
