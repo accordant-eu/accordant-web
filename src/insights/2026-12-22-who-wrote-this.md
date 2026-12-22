@@ -44,6 +44,8 @@ The agent owns the middle. The person owns both ends: intent, judgment and accou
 
 What goes wrong is rarely the agent drafting. It is the work having no agreed frame. Without a stated intent, the piece answers a question nobody asked. Without real material, the agent fills the gaps with plausible detail, and plausible detail is how false claims get published. Without the person's judgment, the piece ends with a conclusion nobody reached.
 
+With a frame in place, the draft is not generic. [Tim Dettmers](https://timdettmers.com/2026/01/13/use-agents-or-be-left-behind/), a professor who uses agents mostly for writing, argues that agent-written text is personal: it is shaped by the author's own thinking and taste, and output that reads as generic is a problem of how the tool is used, not of the tool. He goes further than this post, saying most text should now be written by agents. The point that matters here is narrower: the person's frame is what makes the draft theirs.
+
 ## Another layer, not a lost author
 
 Software has been here before. The first computers were programmed by wiring logic by hand. Then came machine code, assembly, compiled languages, interpreted languages, frameworks and libraries. Each layer took the person writing the program further from the bare metal, and each one lost some context on the way down. A programmer today does not know which instructions the chip will run, and mostly does not need to. The productivity gained outweighed what was lost, every time.
@@ -67,6 +69,8 @@ What works better is to review the claims, not the sentences. On this site, ever
 
 The person reads the claims marked "from memory" first, then the risky lines. Their edits are written down, because the edits show where drafting goes wrong.
 
+Dettmers also counts a cost that is easy to leave out: reading what an agent produced takes time, and that time belongs in any estimate of what the agent saves. A review sheet is a way to keep that cost down without skipping the read.
+
 The same move works outside writing. A code review that starts from "what does this change claim to do, and how do we know" catches more than one that starts from the diff.
 
 ## Co-written pieces as a body of work
@@ -82,6 +86,8 @@ Three habits make that visible:
 ## Saying who did what
 
 Disclosure works best when it describes the split rather than apologising for it. "AI-generated" says almost nothing. A line that names the layers says what a reader needs: who brought the question, where the material came from, who drafted, and who stands behind the conclusion.
+
+The software engineer [Mitchell Hashimoto](https://x.com/mitchellh/status/1963712007468986518) goes further: he argues that sharing the conversation with the AI should become normal, because it shows who is steering the assistant with thought and who is just producing slop. This site stops short of that. It publishes the split of the work and, in each post's pull request, the review sheet, but not the conversations.
 
 That is the form the posts here use: drafted by the agent from the lab's own records, with the question, the judgment and the closing take from the owner.
 
