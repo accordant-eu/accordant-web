@@ -86,6 +86,10 @@ The suite grew from 207 tests at the first review to 312 tests at the fifth.
 
 The next post is about what happened when one agent became several, and why the standard had to move from the agent into the repository.
 
+## Further reading
+
+- [Dan Shipper and Kieran Klaassen, "Compound Engineering: How Every Codes With Agents"](https://every.to/chain-of-thought/compound-engineering-how-every-codes-with-agents) (December 2025). Runs many specialised review agents on each change, and ends each piece of work by asking whether the system would catch the same problem automatically next time. The same idea as the checklist that learns.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the first week of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the first week of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

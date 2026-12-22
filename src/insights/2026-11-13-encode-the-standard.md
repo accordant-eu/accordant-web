@@ -85,6 +85,10 @@ The brief holds no state on purpose. Sessions end. A new one has to pick up the 
 
 The next post is about the shape the team took a week later, when four workstreams became about a dozen: lanes, leads and a Chief of Staff.
 
+## Further reading
+
+- [OpenAI, "Harness engineering: leveraging Codex in an agent-first world"](https://openai.com/index/harness-engineering/) (February 2026). Enforces structure with custom linters and structural tests, and when written guidance falls short, turns the rule into code. It also reports that one large instructions file did not work, and that knowledge an agent cannot see in the repository effectively does not exist for it. Close to this week's decisions.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the second week of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the second week of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

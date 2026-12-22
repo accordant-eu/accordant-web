@@ -83,6 +83,10 @@ None of this needs new machinery. It needs the tiers written down where every ag
 
 This is the first post in a second series, Concepts: one idea per post, taken from the lab and useful beyond it. The lab notes go on week by week.
 
+## Further reading
+
+- [OpenAI, "Harness engineering: leveraging Codex in an agent-first world"](https://openai.com/index/harness-engineering/) (February 2026). Within each domain, code may depend only forward through a fixed set of layers, and cross-cutting concerns enter through one explicit interface, all enforced by linters and tests. The article sums it up as enforcing boundaries centrally and allowing autonomy locally: the same shape as core, enablers and add-ons.
+
 ---
 
-*Written in December 2026 from the project's own records, as a look back across the first ten weeks of lab notes. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, as a look back across the first ten weeks of lab notes. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

@@ -98,6 +98,10 @@ What was **not** taken matters as much: no CI service, no splitting the suite. W
 
 The next post is about the rule underneath all of these gates: the model reads, the checks decide.
 
+## Further reading
+
+- [OpenAI, "Harness engineering: leveraging Codex in an agent-first world"](https://openai.com/index/harness-engineering/) (February 2026). A useful contrast. That team runs with minimal blocking merge gates, because when agents produce far more than people can read, "corrections are cheap, and waiting is expensive". It adds that this would be irresponsible where throughput is low. The lab made the other choice for its riskiest changes and its releases, because the app works on real records and runs on a live server.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the second half of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the second half of November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

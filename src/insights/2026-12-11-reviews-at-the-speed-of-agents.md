@@ -100,6 +100,10 @@ Two more reads were added in early December.
 
 The next post is about the opposite problem: guards that cost more than they protect, and the audit that went looking for them.
 
+## Further reading
+
+- [Dan Shipper and Kieran Klaassen, "Compound Engineering: How Every Codes With Agents"](https://every.to/chain-of-thought/compound-engineering-how-every-codes-with-agents) (December 2025). Lists "every line must be manually reviewed" among the beliefs to let go: if you do not trust the output, fix the system rather than reading everything by hand. The rule here takes a middle path: read by risk, and turn every finding into a rule or a test.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the first weeks of December. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the first weeks of December. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*

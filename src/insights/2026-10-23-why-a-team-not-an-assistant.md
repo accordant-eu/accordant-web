@@ -84,6 +84,11 @@ That points to an approach. Start small, with one agent and clear ground rules, 
 
 The next post is about day one: the ground rules written before the first line of code.
 
+## Further reading
+
+- [Simon Willison, "Embracing the parallel coding agent lifestyle"](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/) (October 2025). Code written by agents still has to be reviewed, so a person's review speed is the natural limit on running several at once: the limit this lab set out to test. He also finds code built from his own specification much cheaper to review.
+- [Anthropic, "How we built our multi-agent research system"](https://www.anthropic.com/engineering/built-multi-agent-research-system) (June 2025). Argues that most coding tasks have fewer truly parallel parts than research, and that agents are not yet good at coordinating and delegating in real time. That is the risk this lab took on.
+
 ---
 
-*Written in December 2026 from the project's own records, looking back at the days before the project started in late October. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it.*
+*Written in December 2026 from the project's own records, looking back at the days before the project started in late October. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*
