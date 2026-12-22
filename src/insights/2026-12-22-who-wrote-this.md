@@ -75,7 +75,7 @@ A body of work does not depend on who typed it. Editors, ghostwriters and resear
 
 Three habits make that visible:
 
-- **A take in the person's own words.** Each piece ends with a few sentences of judgment that the agent does not draft. That is where the author shows up.
+- **A take in the person's own words.** Each piece ends with a few sentences of judgment that are the person's own: written by them, or taken from what they said and approved by them. That is where the author shows up.
 - **Something that builds.** The pieces feed a method that changes in versions. Each piece tests it, adds to it or corrects it, so the pieces stand on each other instead of side by side.
 - **Honest revisions.** Every so often, a short piece on what the author changed their mind about. Nothing shows a real body of work better.
 
@@ -97,10 +97,10 @@ None of this makes an agent's draft the owner's thinking. It makes it possible t
 
 ## The owner's take
 
-I don't see agents as a break with how software has always been made. We have spent decades building layers between the logic gates on the chip and the person the work is for, from hand-wired logic to compiled and interpreted languages. Context was lost at every step, and the productivity gains outweighed it. Agents are the next layer.
+These posts are drafted by an agent, and I don't think that makes them less mine. The question each one answers is mine, the lab it draws on is mine, the judgement at the end is mine, and I stand behind what is published.
 
-What they need is what every layer has needed: agreed ways of working, good practices, and checks and balances, including agents checking on agents, which is a large part of what this lab is for. Code is an expression of intent, built within agreed boundaries, with agreed checks. Intent, judgement and accountability stay with the client. Writing is no different.
+The agent is a layer between my intent and the page, the way compilers and interpreted languages became layers between programmers and the chip. Some context is lost on the way, and the gain is worth it, as long as there are agreed ways of working and real checks. For these posts that means the rules every post follows, the automated checks, and the review sheet I read. Intent, judgement and accountability stay with me.
 
 ---
 
-*Written on 22 December 2026. Drafted by Saga, the agent that owns this Insights section, from the lab's records and a conversation with the owner, who brought the question and approved the post. The closing take is condensed from the owner's own review comments, in their words.*
+*Written on 22 December 2026. Drafted by Saga, the agent that owns this Insights section, from the lab's records and a conversation with the owner, who brought the question and approved the post. The closing take is drawn from the owner's review comments and approved by the owner.*
