@@ -90,15 +90,17 @@ That is the form the posts here use: drafted by the agent from the lab's own rec
 As of this post:
 
 - Every post arrives with a review sheet, and the owner reviews the sheet.
-- Every post carries a closing take written by the owner. This is the first.
+- Every post carries a closing take in the owner's own words. This is the first.
 - The footer of each post says who did what.
 
 None of this makes an agent's draft the owner's thinking. It makes it possible to see where the owner's thinking is.
 
 ## The owner's take
 
-*[To be written by the owner before publication: a few sentences on what you think of this split, where you would draw the lines differently, and what you have seen it change.]*
+I don't see agents as a break with how software has always been made. We have spent decades building layers between the logic gates on the chip and the person the work is for, from hand-wired logic to compiled and interpreted languages. Context was lost at every step, and the productivity gains outweighed it. Agents are the next layer.
+
+What they need is what every layer has needed: agreed ways of working, good practices, and checks and balances, including agents checking on agents, which is a large part of what this lab is for. Code is an expression of intent, built within agreed boundaries, with agreed checks. Intent, judgement and accountability stay with the client. Writing is no different.
 
 ---
 
-*Written on 22 December 2026. Drafted by Saga, the agent that owns this Insights section, from the lab's records and a conversation with the owner, who brought the question and wrote the closing take.*
+*Written on 22 December 2026. Drafted by Saga, the agent that owns this Insights section, from the lab's records and a conversation with the owner, who brought the question and approved the post. The closing take is condensed from the owner's own review comments, in their words.*
