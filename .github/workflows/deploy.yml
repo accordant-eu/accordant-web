@@ -84,9 +84,10 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           printf '%s %s\n' "$DEPLOY_HOST" "$HOST_KEY" > ~/.ssh/known_hosts
           SSH="ssh -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
-          TARGET=/srv/accordant-web
+          # This repo's own key; the server locks it to one deploy script, which accepts only an
+          # rsync upload into the site's _site.new/ (the target path is relative to it) and "swap".
           # Upload next to the live copy, then swap, so the site is never half-deployed.
-          rsync -a --delete --chmod=D755,F644 -e "$SSH" _site/ "$DEPLOY_USER@$DEPLOY_HOST:$TARGET/_site.new/"
-          $SSH "$DEPLOY_USER@$DEPLOY_HOST" "set -e; cd $TARGET; rm -rf _site.old; mv _site _site.old; mv _site.new _site; rm -rf _site.old"
+          rsync -a --delete --chmod=D755,F644 -e "$SSH" _site/ "$DEPLOY_USER@$DEPLOY_HOST:./"
+          $SSH "$DEPLOY_USER@$DEPLOY_HOST" swap
           echo "Deployed: $(git rev-parse --short HEAD)"
           rm -f ~/.ssh/deploy_key
