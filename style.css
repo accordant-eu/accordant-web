@@ -480,6 +480,13 @@ footer { background: var(--navy-dark); padding: 1.25rem 0; }
   font-size: 1.02rem;
   line-height: 1.75;
 }
+.article-content a,
+.series-about a,
+.section-intro ~ p a:not([class]) {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .article-content h2 {
   margin-top: 2.5rem;
   margin-bottom: 0.9rem;
