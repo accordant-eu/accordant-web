@@ -520,6 +520,22 @@ footer { background: var(--navy-dark); padding: 1.25rem 0; }
   background: #f8fafc;
   font-weight: 600;
 }
+.article-content .kit-download { margin-bottom: 0.4rem; }
+.kit-file { margin-bottom: 1.5rem; }
+.kit-file summary { cursor: pointer; color: var(--navy); }
+.kit-file pre {
+  margin-top: 0.75rem;
+  padding: 1rem 1.15rem;
+  max-height: 32rem;
+  overflow: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.kit-file pre code { background: none; padding: 0; }
 .series-about {
   margin-top: 3rem;
   padding: 1.25rem 1.5rem;

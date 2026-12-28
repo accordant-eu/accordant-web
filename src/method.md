@@ -60,7 +60,7 @@ It comes from one lab, one codebase and one owner. Read it as a working method t
 
 ## If you are starting with one or two agents
 
-You do not need all thirteen. The lab's own first weeks suggest this order:
+You do not need all thirteen. The lab's own first weeks suggest this order, and the [starter kit](/starter-kit/) has a template for each step:
 
 1. **Write the boundaries before the features,** in one file every agent reads first. Make the most important one a test. ([Day one](/insights/day-one-ground-rules-before-code/))
 2. **Record decisions with the options you rejected,** so the next session does not reopen them.
