@@ -36,12 +36,14 @@ src/
 ├── index.njk                 # Homepage
 ├── insights.njk              # /insights/
 ├── method.md                 # /method/, the versioned summary of what the posts add up to
+├── starter-kit.md            # /starter-kit/, shows the templates in starter-kit/ (kitFile shortcode)
 ├── sitemap.njk               # /sitemap.xml, generated from the insights collection
 ├── feed.njk                  # /feed.xml, Atom feed of the latest 30 posts (summaries)
 └── insights/
     ├── insights.11tydata.js  # layout + address for every post
     └── YYYY-MM-DD-slug.md    # posts
 _includes/                    # base.njk, article.njk
+starter-kit/                  # the templates themselves, CC0; copied to /starter-kit/ for download
 lib/posts.js                  # "published" rule, post checks, post summaries
 og-image.png                  # link-preview image (1200x630), drawn by scripts/og_image.py
 .eleventy.js                  # filters, insights collection
