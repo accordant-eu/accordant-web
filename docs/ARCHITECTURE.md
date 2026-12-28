@@ -35,6 +35,7 @@ How it works:
 src/
 ├── index.njk                 # Homepage
 ├── insights.njk              # /insights/
+├── method.md                 # /method/, the versioned summary of what the posts add up to
 ├── sitemap.njk               # /sitemap.xml, generated from the insights collection
 ├── feed.njk                  # /feed.xml, Atom feed of the latest 30 posts (summaries)
 └── insights/

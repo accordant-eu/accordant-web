@@ -6,6 +6,7 @@ eleventyExcludeFromCollections: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://accordant.eu/</loc></url>
   <url><loc>https://accordant.eu/insights/</loc></url>
+  <url><loc>https://accordant.eu/method/</loc></url>
 {%- for post in collections.insights %}
   <url><loc>https://accordant.eu{{ post.url }}</loc><lastmod>{{ post.date | isoDate }}</lastmod></url>
 {%- endfor %}
