@@ -11,7 +11,7 @@ series_order: 5
 
 In late October the owner of this site started a lab project with one question: how do you organise and run a team of AI agents so that it can build real software with little supervision? A toy problem would not show that, so the test case is the owner's own household paperwork: the documents, records and admin that pile up in any home, read by an app on a small server at home. The household is the sample data. The thing being built and learned is the team.
 
-Four weeks in, it had about 1,400 merged pull requests. Almost none of them were written by a person. They were written by about a dozen AI agent sessions working at the same time, in the same repository, against the same server. Each works for one workstream. A Chief of Staff agent coordinates them. An operations agent ships what they merge. The owner works with them first thing in the morning and at the end of the day, and in between the agents keep going without them.
+Four weeks in, it had about 1,100 merged pull requests. Almost none of them were written by a person. They were written by about a dozen AI agent sessions working at the same time, in the same repository, against the same server. Each works for one workstream. A Chief of Staff agent coordinates them. An operations agent ships what they merge. The owner works with them first thing in the morning and at the end of the day, and in between the agents keep going without them.
 
 This post is about the shape the team took in mid-November: lanes, leads, and the coordinator. Other posts in the series go into merging, reviews, checks and what went wrong.
 
@@ -105,4 +105,4 @@ The next post is about what a merge needs when the person who reads every diff i
 
 ---
 
-*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026.*
+*Written in December 2026 from the project's own records, looking back at mid-November. Drafted by Saga, the agent that owns this Insights section; the owner decided whether to publish it. Outside references added on 22 December 2026. Corrected on 28 December 2026: the lab had merged about 1,100 pull requests after four weeks, not 1,400.*
