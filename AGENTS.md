@@ -77,6 +77,11 @@ in full, name its author, link to the original, paraphrase rather than quote (at
 where the post disagrees. List each one in the review sheet's "Outside references" section. A post that cites
 others gets a close review.
 
+**The method page.** `src/method.md` (`/method/`) sums up what the posts add up to, with a label for how far each
+practice has been tested. Every new post says in its review sheet whether it changes the method: no, adds
+evidence, or changes it. If it does, update the page and its version list in the same PR. The owner confirms
+every label and claim. A post dated in the future can't be linked yet, so update the page once it is out.
+
 **Scheduled posts.** A post dated in the future (Madrid time) is left out of the site, the
 homepage list, `/insights/` and the sitemap until its date. A daily deploy (about 06:05–07:05
 Madrid, later if GitHub is slow) publishes everything dated up to that day and logs the posts

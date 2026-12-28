@@ -39,6 +39,15 @@ Every statement of fact or lesson a reader could check or disagree with, in the 
 
 <!-- What this post says that no earlier post has said. If the answer is "little", say so. -->
 
+## Does this change the method?
+
+<!-- The method page is src/method.md (/method/). Answer with one of these, and name the practice:
+- No: the post stands on its own.
+- Adds evidence: a practice's label changes, for example from "in use" to "tested".
+- Changes it: a practice is added, revised or dropped.
+For the last two, update src/method.md in this PR: the practice, a link to this post, the version number and
+date (title, heading and top line), and a line under "Versions". The owner confirms every label and claim. -->
+
 ## Lines to read closely
 
 | Line (short quote) | Why |
