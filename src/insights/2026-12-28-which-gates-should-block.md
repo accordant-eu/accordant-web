@@ -87,7 +87,7 @@ The line is not fixed. Two things move it.
 
 I would accept lighter gates for a lot of work. Anything that is only for internal use is the obvious example, as long as it doesn't touch personal data or credentials.
 
-But let's be clear on what we mean by a check. It doesn't have to be done by a human. It can also be another agent. I don't check any of the work the agents do to build out the lab's platform.
+But let's be clear on what we mean by a check. It doesn't have to be done by a human. It can also be another agent. I don't review the code the agents write for the lab's platform.
 
 ---
 
